@@ -1,0 +1,10 @@
+Teste 2: Senha-mestra incorreta
+Executado em 14/12/2026 16:54:10
+
+
+=== Teste 2: senha-mestra incorreta ===
+GET /cofres/63c089a1-60fb-47a3-ba6f-358af305d4ac/segredos/3b946986-9fa9-40f4-963e-0d95541192f1
+Cabeçalho X-Senha-Mestra: (senha incorreta)
+Status: 401
+Corpo:  {"detail":"senha-mestra incorreta"}
+Corpo sem conteúdo do segredo: True

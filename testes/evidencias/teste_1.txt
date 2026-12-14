@@ -1,0 +1,15 @@
+Teste 1: Nonces distintos
+Executado em 14/12/2026 16:54:10
+
+=== Teste 1: nonces distintos ===
+Mesma senha cadastrada duas vezes, com títulos diferentes.
+
+Consulta à tabela segredos no Supabase:
+titulo               | nonce            | criptograma             
+---------------------+------------------+-------------------------
+Teste 1 - registro A | NIUWz5V7YIkhSztT | h4qrgtmYvL8Bhj5HpOUWJA==
+Teste 1 - registro B | oK61IBopdLscRNFb | Z0unZkKYHYHtx0fqRLS+6w==
+
+Nonces diferentes: True
+Criptogramas diferentes: True
+As duas leituras pela API devolvem a mesma senha cadastrada: True

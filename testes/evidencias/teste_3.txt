@@ -1,0 +1,16 @@
+Teste 3: O que o invasor enxerga
+Executado em 14/12/2026 16:54:11
+
+
+=== Teste 3: o que o invasor enxerga ===
+Equivalente a: select titulo, usuario, nonce, criptograma, etiqueta from public.segredos;
+(consulta feita com a chave pública do projeto, a mesma que um invasor teria)
+
+titulo               | usuario | nonce            | criptograma              | etiqueta                
+---------------------+---------+------------------+--------------------------+-------------------------
+Teste 1 - registro A | roteiro | NIUWz5V7YIkhSztT | h4qrgtmYvL8Bhj5HpOUWJA== | jCa+5+u8x2jZNmqVcnR9pw==
+Teste 1 - registro B | roteiro | oK61IBopdLscRNFb | Z0unZkKYHYHtx0fqRLS+6w== | 9R8/ut7/a/ps9ldTwBjaPA==
+
+Alguma senha em texto claro no resultado: False
+Colunas guardadas na tabela cofres: id, nome, kdf_sal, kdf_iteracoes, verificador_nonce, verificador_criptograma, verificador_etiqueta, criado_em
+Nenhuma coluna guarda a senha-mestra ou a chave derivada.

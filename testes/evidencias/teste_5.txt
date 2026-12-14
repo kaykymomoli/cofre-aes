@@ -1,0 +1,14 @@
+Teste 5: Troca de criptogramas entre registros
+Executado em 14/12/2026 16:54:12
+
+
+=== Teste 5: troca de criptogramas entre registros ===
+nonce, criptograma e etiqueta do segredo 4a0bb5c1-4933-4e80-b99e-aaa6f53b622c
+copiados para o segredo                  1eb49e91-b948-4cd9-b5f1-ddbac8f59d04
+
+Leitura do segredo de origem : status 200
+Leitura do segredo de destino: status 500
+Corpo (destino): {"detail":"registro adulterado: etiqueta de autenticação inválida"}
+AAD usado na cifragem (origem): 63c089a1-60fb-47a3-ba6f-358af305d4ac|4a0bb5c1-4933-4e80-b99e-aaa6f53b622c
+AAD usado na leitura (destino): 63c089a1-60fb-47a3-ba6f-358af305d4ac|1eb49e91-b948-4cd9-b5f1-ddbac8f59d04
+Como os AAD são diferentes, a etiqueta não confere e a leitura é recusada.

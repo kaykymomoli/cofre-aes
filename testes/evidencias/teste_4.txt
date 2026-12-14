@@ -1,0 +1,14 @@
+Teste 4: Registro adulterado
+Executado em 14/12/2026 16:54:11
+
+
+=== Teste 4: registro adulterado ===
+Leitura antes da adulteração: status 200
+Equivalente a: update public.segredos set criptograma = 'X' || substring(criptograma from 2)
+               where id = '0fa2398c-dfca-4e47-8587-8939d02db166';
+criptograma antes : +qYX233VGH56uV+Y0OsgtQ==
+criptograma depois: XqYX233VGH56uV+Y0OsgtQ==
+
+Leitura pela API com a senha-mestra correta:
+Status: 500
+Corpo:  {"detail":"registro adulterado: etiqueta de autenticação inválida"}
